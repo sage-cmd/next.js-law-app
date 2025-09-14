@@ -1,0 +1,7 @@
+/* src/app/globals.css */
+@import "tailwindcss";
+
+/* Optional: Override default font */
+body {
+  font-family: 'Inter', sans-serif;
+}
